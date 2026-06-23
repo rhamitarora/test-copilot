@@ -1,0 +1,30 @@
+# Book PDFs (do not push large/copyrighted PDF files)
+books/**
+!books/.gitkeep
+
+# Vector store (generated, large)
+vectorstore/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# Environment / secrets
+.env
+*.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

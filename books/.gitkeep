@@ -1,0 +1,3 @@
+# Place your OpenShift / Kubernetes book PDFs here.
+# PDF files in this folder are intentionally git-ignored.
+# Organize them in subfolders (e.g. books-1/, books-2/) before running ingestion.
